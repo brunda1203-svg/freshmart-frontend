@@ -1,0 +1,154 @@
+
+.profile-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f5faf5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.profile-container h1 {
+  color: #183d27;
+  margin-bottom: 25px;
+}
+
+.profile-avatar {
+  width: 95px;
+  height: 95px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #24833b;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.profile-container h2 {
+  color: #183d27;
+  margin-bottom: 5px;
+}
+
+.profile-container > p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.profile-container form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.profile-container label {
+  margin-bottom: 7px;
+  color: #333;
+  font-weight: bold;
+}
+
+.profile-container input,
+.profile-container textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.profile-container input:focus,
+.profile-container textarea:focus {
+  outline: none;
+  border-color: #24833b;
+  box-shadow: 0 0 0 2px rgba(36, 131, 59, 0.1);
+}
+
+.profile-container input:disabled,
+.profile-container textarea:disabled {
+  background: #f2f2f2;
+  color: #555;
+  cursor: not-allowed;
+}
+
+.profile-container button {
+  padding: 13px;
+  background: #24833b;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.profile-container button:hover {
+  background: #17652c;
+}
+
+.profile-container button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.profile-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.profile-buttons button {
+  flex: 1;
+}
+
+.profile-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.profile-links a {
+  color: #24833b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.profile-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .profile-page {
+    padding: 25px 15px;
+  }
+
+  .profile-container {
+    padding: 22px;
+  }
+
+  .profile-buttons {
+    flex-direction: column;
+  }
+
+  .profile-links {
+    gap: 15px;
+  }
+}
